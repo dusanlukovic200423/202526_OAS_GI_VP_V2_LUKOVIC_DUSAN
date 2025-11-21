@@ -27,5 +27,9 @@ CREATE ROLE
 postgres=# GRANT ALL PRIVILEGES ON DATABASE app TO app;
 GRANT</p>
 
+## Zadatak 22:
+<p>build -t postgres_init . docker run -d --name baza_1 -e POSTGRES_PASSWORD=sifra </p>
+<p>ovde sam nazvao kontejner baza_1 bi se razlikovao</p>
+<p>postgres_init docker exec -it baza_1  psql -U app -d app </p>
 
 
